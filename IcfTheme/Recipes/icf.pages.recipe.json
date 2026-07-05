@@ -1,7 +1,7 @@
 {
   "name": "Icf.Pages",
   "displayName": "formAdria ICF — pages and main menu",
-  "description": "Seeds the 7 public pages and the main menu for the icf tenant.",
+  "description": "Seeds the public pages (incl. Stanovi Koprivnica) and the main menu for the icf tenant.",
   "author": "formAdria",
   "website": "https://icf.formadria.com",
   "version": "1.0.0",
@@ -380,6 +380,141 @@
           }
         },
         {
+          "ContentItemId": "icfpgkoprivnica00000000000",
+          "ContentType": "Page",
+          "DisplayText": "Stanovi Koprivnica",
+          "Latest": true,
+          "Published": true,
+          "Author": "admin",
+          "Page": {},
+          "TitlePart": {
+            "Title": "Stanovi Koprivnica"
+          },
+          "AutoroutePart": {
+            "Path": "koprivnica",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "FlowPart": {
+            "Widgets": [
+              {
+                "ContentItemId": "icfwidkophero0000000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"icf-hero\"><div class=\"container\"><div class=\"icf-hero-grid\"><div><span class=\"icf-hero-eyebrow\">Novogradnja · Kolodvorska ulica 37, Koprivnica</span><h1>Tri nova stana u Koprivnici.</h1><p class=\"lead\">Nadomak središta Koprivnice gradi se obiteljska kuća s tri stana u energetski učinkovitom VHG ICF sustavu. Svaki stan ima vlastiti vanjski prostor — vrt, terasu ili prostrano spremište — te parkirna mjesta u dvorištu. Zgrada je trenutačno u izgradnji, a stanove je moguće rezervirati već sada.</p><a href=\"/kontakt\" class=\"btn btn-icf-primary\">Pošaljite upit</a> <a href=\"/IcfTheme/files/altinet-koprivnica-tlocrti.pdf\" target=\"_blank\" class=\"btn btn-icf-outline ms-2\">Tlocrti s mjerama (PDF)</a><div class=\"icf-hero-trust\"><span>Građeno u VHG ICF sustavu</span><span>Novogradnja u izgradnji</span><span>Vrt, terasa ili spremište uz svaki stan</span><span>Parkirna mjesta u dvorištu</span></div></div><div><img class=\"icf-hero-image\" src=\"/IcfTheme/img/koprivnica/koprivnica-naslovna.jpg\" alt=\"Vizualizacija stambene zgrade — Kolodvorska ulica 37, Koprivnica\" /></div></div></div></section>"
+                  }
+                }
+              },
+              {
+                "ContentItemId": "icfwidkopstats000000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"icf-section\"><div class=\"container\"><div class=\"row mb-4\"><div class=\"col-lg-8\"><span class=\"icf-hero-eyebrow\">Projekt u brojkama</span><h2>Mala zgrada, tri doma.</h2></div></div><div class=\"icf-stats\"><div class=\"icf-stat\"><strong>3</strong><span>stana u zgradi</span></div><div class=\"icf-stat\"><strong>62–102 m²</strong><span>neto površine stanova</span></div><div class=\"icf-stat\"><strong>2</strong><span>etaže — prizemlje i kat</span></div><div class=\"icf-stat\"><strong>U izgradnji</strong><span>rezervacije u tijeku</span></div></div></div></section>"
+                  }
+                }
+              },
+              {
+                "ContentItemId": "icfwidkopstanovi0000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"icf-section icf-section-light\"><div class=\"container\"><div class=\"row mb-5\"><div class=\"col-lg-8\"><span class=\"icf-hero-eyebrow\">Ponuda stanova</span><h2>Tri stana, tri načina života.</h2><p class=\"lead\">Sve mjere i tlocrti preuzeti su iz glavnog projekta — kote na nacrtima su u centimetrima.</p></div></div><div class=\"icf-stan\" id=\"stan-1\"><div class=\"icf-stan-header\"><div><span class=\"icf-hero-eyebrow\">Stan 1 · prizemlje</span><h3>Stan s dvije spavaće sobe i vrtom</h3></div><span class=\"icf-stan-price\">Cijena na upit</span></div><div class=\"icf-stan-facts\"><div class=\"icf-stan-fact\"><strong>62,26 m²</strong><span>neto površina stana</span></div><div class=\"icf-stan-fact\"><strong>2</strong><span>spavaće sobe</span></div><div class=\"icf-stan-fact\"><strong>Vrt</strong><span>vlastiti vanjski prostor</span></div><div class=\"icf-stan-fact\"><strong>Prizemlje</strong><span>etaža</span></div></div><div class=\"row g-4 align-items-start\"><div class=\"col-lg-6\"><div class=\"icf-stan-plan\"><img src=\"/IcfTheme/img/koprivnica/stan1-tlocrt.png?v=3\" alt=\"Tlocrt stana 1 — prizemlje\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Tlocrt stana 1 s mjerama — izvod iz glavnog projekta (kote u cm)</div></div><div class=\"col-lg-6\"><div class=\"icf-feature-image-frame\"><img src=\"/IcfTheme/img/koprivnica/stan1-pozicija.jpg\" alt=\"Pozicija stana 1 u zgradi\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Pozicija stana 1 u zgradi</div><details class=\"icf-faq-item\"><summary>Prostorije i površine</summary><table class=\"icf-stan-rooms\"><tr><td>Vjetrobran</td><td>3,47 m²</td></tr><tr><td>Vešeraj / tehnika</td><td>2,80 m²</td></tr><tr><td>Dnevni boravak</td><td>14,58 m²</td></tr><tr><td>Blagovaonica i kuhinja</td><td>16,08 m²</td></tr><tr><td>Hodnik</td><td>2,92 m²</td></tr><tr><td>Soba</td><td>8,07 m²</td></tr><tr><td>Kupaonica</td><td>4,06 m²</td></tr><tr><td>Soba</td><td>10,28 m²</td></tr><tr class=\"icf-stan-total\"><td>Ukupno</td><td>62,26 m²</td></tr></table></details><div class=\"mt-3\"><a href=\"/kontakt\" class=\"btn btn-icf-primary\">Upit za Stan 1</a></div></div></div></div><div class=\"icf-stan\" id=\"stan-2\"><div class=\"icf-stan-header\"><div><span class=\"icf-hero-eyebrow\">Stan 2 · kat</span><h3>Stan s dvije spavaće sobe i terasom</h3></div><span class=\"icf-stan-price\">Cijena na upit</span></div><div class=\"icf-stan-facts\"><div class=\"icf-stan-fact\"><strong>67,68 m²</strong><span>neto površina (s natkrivenom terasom)</span></div><div class=\"icf-stan-fact\"><strong>8,95 m²</strong><span>natkrivena terasa</span></div><div class=\"icf-stan-fact\"><strong>2</strong><span>spavaće sobe</span></div><div class=\"icf-stan-fact\"><strong>Kat</strong><span>etaža</span></div></div><div class=\"row g-4 align-items-start\"><div class=\"col-lg-6\"><div class=\"icf-stan-plan\"><img src=\"/IcfTheme/img/koprivnica/stan2-tlocrt.png?v=3\" alt=\"Tlocrt stana 2 — kat\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Tlocrt stana 2 s mjerama — izvod iz glavnog projekta (kote u cm)</div></div><div class=\"col-lg-6\"><div class=\"icf-feature-image-frame\"><img src=\"/IcfTheme/img/koprivnica/stan2-pozicija.jpg\" alt=\"Pozicija stana 2 u zgradi\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Pozicija stana 2 u zgradi</div><details class=\"icf-faq-item\"><summary>Prostorije i površine</summary><table class=\"icf-stan-rooms\"><tr><td>Vjetrobran</td><td>2,40 m²</td></tr><tr><td>Dnevni boravak</td><td>12,03 m²</td></tr><tr><td>Blagovaonica i kuhinja</td><td>16,66 m²</td></tr><tr><td>Kupaonica</td><td>5,39 m²</td></tr><tr><td>Hodnik</td><td>2,06 m²</td></tr><tr><td>Soba</td><td>10,33 m²</td></tr><tr><td>Soba</td><td>8,42 m²</td></tr><tr><td>Ostava</td><td>1,44 m²</td></tr><tr><td>Natkrivena terasa</td><td>8,95 m²</td></tr><tr class=\"icf-stan-total\"><td>Ukupno</td><td>67,68 m²</td></tr></table></details><div class=\"mt-3\"><a href=\"/kontakt\" class=\"btn btn-icf-primary\">Upit za Stan 2</a></div></div></div></div><div class=\"icf-stan\" id=\"stan-3\"><div class=\"icf-stan-header\"><div><span class=\"icf-hero-eyebrow\">Stan 3 · kat + prizemlje</span><h3>Stan s natkrivenom terasom, vrtom i velikim spremištem</h3></div><span class=\"icf-stan-price\">Cijena na upit</span></div><div class=\"icf-stan-facts\"><div class=\"icf-stan-fact\"><strong>66,03 m²</strong><span>stan na katu (s natkrivenom terasom)</span></div><div class=\"icf-stan-fact\"><strong>32,83 m²</strong><span>spremišta u prizemlju</span></div><div class=\"icf-stan-fact\"><strong>10,39 m²</strong><span>natkrivena terasa</span></div><div class=\"icf-stan-fact\"><strong>Vrt</strong><span>vlastiti vanjski prostor</span></div></div><div class=\"row g-4 align-items-start\"><div class=\"col-lg-6\"><div class=\"icf-stan-plan\"><img src=\"/IcfTheme/img/koprivnica/stan3-tlocrt.png?v=3\" alt=\"Tlocrt stana 3 — kat\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Tlocrt stana 3 (kat) s mjerama — izvod iz glavnog projekta (kote u cm)</div><div class=\"icf-stan-plan\"><img src=\"/IcfTheme/img/koprivnica/stan3-spremiste.png?v=3\" alt=\"Tlocrt spremišta stana 3 — prizemlje\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Spremišta stana 3 (prizemlje) — izvod iz glavnog projekta</div></div><div class=\"col-lg-6\"><div class=\"icf-feature-image-frame\"><img src=\"/IcfTheme/img/koprivnica/stan3-pozicija.jpg\" alt=\"Pozicija stana 3 u zgradi\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Pozicija stana 3 u zgradi</div><details class=\"icf-faq-item\"><summary>Prostorije i površine</summary><table class=\"icf-stan-rooms\"><tr><td>Vjetrobran</td><td>2,93 m²</td></tr><tr><td>Hodnik</td><td>6,98 m²</td></tr><tr><td>Soba</td><td>9,42 m²</td></tr><tr><td>Kupaonica</td><td>5,13 m²</td></tr><tr><td>Ostava</td><td>2,17 m²</td></tr><tr><td>Kuhinja</td><td>8,80 m²</td></tr><tr><td>Blagovaonica</td><td>11,46 m²</td></tr><tr><td>Dnevni boravak</td><td>8,75 m²</td></tr><tr><td>Natkrivena terasa</td><td>10,39 m²</td></tr><tr class=\"icf-stan-total\"><td>Ukupno kat</td><td>66,03 m²</td></tr><tr><td>Spremište</td><td>19,11 m²</td></tr><tr><td>Spremište</td><td>4,38 m²</td></tr><tr><td>Spremište</td><td>9,34 m²</td></tr><tr><td>Natkriveni ulaz</td><td>2,95 m²</td></tr><tr class=\"icf-stan-total\"><td>Ukupno prizemlje</td><td>35,78 m²</td></tr></table></details><div class=\"mt-3\"><a href=\"/kontakt\" class=\"btn btn-icf-primary\">Upit za Stan 3</a></div></div></div></div></div></section>"
+                  }
+                }
+              },
+              {
+                "ContentItemId": "icfwidkopicf00000000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"icf-section\"><div class=\"container\"><div class=\"row align-items-center g-5\"><div class=\"col-lg-6\"><span class=\"icf-hero-eyebrow\">Sustav gradnje</span><h2>Građeno u VHG ICF sustavu — čvrsto, toplo i tiho.</h2><p class=\"lead\">Nosivi zidovi zgrade izvode se u ICF sustavu: 20 cm armiranog betona lijeva se u Neopor® izolacijske oplate s 2 × 7,5 cm izolacije. Konstrukcija i izolacija nastaju u jednoj fazi — bez toplinskih mostova.</p><ul><li><strong>Niski režijski troškovi</strong> — kontinuirana izolacija znači i do 70% nižu potrošnju energije za grijanje i hlađenje.</li><li><strong>Ugodna klima cijele godine</strong> — masivni zidovi ublažavaju ljetne vrućine i zimsku hladnoću.</li><li><strong>Mir i tišina</strong> — izvrsna zvučna izolacija prema ulici i među stanovima.</li><li><strong>Sigurnost i trajnost</strong> — armiranobetonska konstrukcija otporna na potres, vatru i vlagu.</li></ul><a href=\"/sustav-gradnje\" class=\"btn btn-icf-outline\">Saznajte više o ICF sustavu</a></div><div class=\"col-lg-6\"><div class=\"icf-feature-image-frame\"><img src=\"/IcfTheme/img/icf/vhg-wall-cross-section.jpg\" alt=\"Presjek ICF zida — armirani beton s obostranom Neopor izolacijom\" loading=\"lazy\" /></div><div class=\"icf-image-caption\">Presjek ICF zida: 20 cm armiranog betona + 2 × 7,5 cm Neopor® izolacije.</div></div></div></div></section>"
+                  }
+                }
+              },
+              {
+                "ContentItemId": "icfwidkopgalerija000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"icf-section\"><div class=\"container\"><div class=\"row mb-4\"><div class=\"col-lg-8\"><span class=\"icf-hero-eyebrow\">Galerija</span><h2>Pogled s ulice i iz dvorišta.</h2></div></div><div class=\"icf-kop-gallery\"><img src=\"/IcfTheme/img/koprivnica/galerija-1.jpg\" alt=\"Vizualizacija — pogled na zgradu s balkonom\" loading=\"lazy\" /><img src=\"/IcfTheme/img/koprivnica/galerija-2.jpg\" alt=\"Vizualizacija — ulična fasada\" loading=\"lazy\" /><img src=\"/IcfTheme/img/koprivnica/galerija-3.jpg\" alt=\"Vizualizacija — terasa stana na katu\" loading=\"lazy\" /><img src=\"/IcfTheme/img/koprivnica/galerija-5.jpg\" alt=\"Vizualizacija — ulaz i parkirna mjesta\" loading=\"lazy\" /><img src=\"/IcfTheme/img/koprivnica/galerija-6.jpg\" alt=\"Vizualizacija — vrt i dvorište\" loading=\"lazy\" /><img src=\"/IcfTheme/img/koprivnica/galerija-7.jpg\" alt=\"Vizualizacija — pogled iz zraka na zgradu i vrtove\" loading=\"lazy\" /></div><p class=\"icf-image-caption mt-3\">3D vizualizacije: Petgrad projektiranje. Prikazi su informativnog karaktera.</p></div></section><section class=\"icf-cta-slim\"><div class=\"container\"><div class=\"icf-cta-slim-inner\"><p class=\"mb-0\">Tlocrti prizemlja i kata s potpunim mjerama, na jednom mjestu.</p><a href=\"/IcfTheme/files/altinet-koprivnica-tlocrti.pdf\" target=\"_blank\" class=\"btn btn-icf-primary\">Preuzmite tlocrte (PDF)</a></div></div></section>"
+                  }
+                }
+              },
+              {
+                "ContentItemId": "icfwidkoplokacija000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"icf-section icf-section-light\"><div class=\"container\"><div class=\"row g-5\"><div class=\"col-lg-6\"><span class=\"icf-hero-eyebrow\">Lokacija</span><h2>Kolodvorska ulica 37, Koprivnica</h2><p class=\"lead\">Stambena ulica uz željeznički kolodvor, nekoliko minuta od središta grada — svakodnevni sadržaji, škole i trgovine na dohvat ruke.</p><p><a href=\"https://www.google.com/maps/search/?api=1&amp;query=Kolodvorska+ulica+37+48000+Koprivnica\" target=\"_blank\" rel=\"noopener\">Otvorite lokaciju u Google kartama</a></p></div><div class=\"col-lg-6\"><h3>Osnovni podaci</h3><ul><li><strong>Adresa:</strong> Kolodvorska ulica 37, 48000 Koprivnica (k.č.br. 1786, k.o. Koprivnica)</li><li><strong>Građevina:</strong> stambena zgrada — obiteljska kuća s tri stambene jedinice</li><li><strong>Investitor i prodaja:</strong> Altinet d.o.o., Čulinečka cesta 146, Zagreb</li><li><strong>Projektna dokumentacija:</strong> Zrcalo-inženjering d.o.o. · Petgrad projektiranje</li></ul></div></div></div></section>"
+                  }
+                }
+              },
+              {
+                "ContentItemId": "icfwidkopcta00000000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"icf-contact-block\"><div class=\"container text-center\"><h2>Zanima vas jedan od stanova?</h2><p class=\"lead mb-4\">Zgrada je u izgradnji — javite nam se za cijenu, dostupnost i dinamiku radova, bez obveza.</p><a href=\"/kontakt\" class=\"btn btn-icf-primary\">Pošaljite upit</a> <a href=\"tel:+38598210756\" class=\"btn btn-icf-outline ms-2 icf-btn-on-dark\">+385 98 210 756</a></div></section>"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
           "ContentItemId": "icfmainmenu000000000000000",
           "ContentType": "Menu",
           "DisplayText": "Main Menu",
@@ -420,27 +555,15 @@
                 }
               },
               {
-                "ContentItemId": "icfmenuitemproduction00000",
+                "ContentItemId": "icfmenuitemkoprivnica00000",
                 "ContentType": "LinkMenuItem",
-                "DisplayText": "Proizvodnja",
+                "DisplayText": "Stanovi Koprivnica",
                 "Latest": false,
                 "Published": false,
                 "Author": "admin",
                 "LinkMenuItemPart": {
-                  "Name": "Proizvodnja",
-                  "Url": "/proizvodnja"
-                }
-              },
-              {
-                "ContentItemId": "icfmenuitemreferences00000",
-                "ContentType": "LinkMenuItem",
-                "DisplayText": "Reference",
-                "Latest": false,
-                "Published": false,
-                "Author": "admin",
-                "LinkMenuItemPart": {
-                  "Name": "Reference",
-                  "Url": "/reference"
+                  "Name": "Stanovi Koprivnica",
+                  "Url": "/koprivnica"
                 }
               },
               {

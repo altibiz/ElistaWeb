@@ -538,6 +538,102 @@ body.icf-body a:not(.btn):not(.navbar-brand):not(.nav-link):hover {
 .icf-section .row,
 .icf-options .row { --bs-gutter-x: 1.5rem; }
 
+/* ============================================================
+   Koprivnica project page (stanovi u prodaji)
+   ============================================================ */
+
+.icf-kop-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+@media (min-width: 576px) { .icf-kop-gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 992px) { .icf-kop-gallery { grid-template-columns: repeat(3, 1fr); } }
+.icf-kop-gallery img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: var(--icf-radius-lg);
+    box-shadow: 0 10px 24px rgba(31, 42, 48, 0.08);
+    display: block;
+}
+
+/* Apartment card */
+.icf-stan {
+    background: #fff;
+    border: 1px solid var(--icf-gray-200);
+    border-radius: var(--icf-radius-lg);
+    padding: 2rem;
+}
+.icf-stan + .icf-stan { margin-top: 2.5rem; }
+@media (max-width: 575.98px) { .icf-stan { padding: 1.25rem; } }
+
+.icf-stan-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+.icf-stan-header h3 { margin: 0; font-size: 1.6rem; }
+.icf-stan-price {
+    background: var(--icf-primary-50);
+    color: var(--icf-primary-dark);
+    font-family: var(--icf-font-display);
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 0.45rem 1.1rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.icf-stan-facts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+@media (min-width: 768px) { .icf-stan-facts { grid-template-columns: repeat(4, 1fr); } }
+.icf-stan-fact {
+    background: var(--icf-gray-100);
+    border: 1px solid var(--icf-gray-200);
+    border-radius: var(--icf-radius);
+    padding: 0.75rem 0.9rem;
+}
+.icf-stan-fact strong {
+    display: block;
+    font-family: var(--icf-font-display);
+    color: var(--icf-charcoal);
+    font-size: 1.05rem;
+    line-height: 1.2;
+}
+.icf-stan-fact span { color: var(--icf-gray-500); font-size: 0.8rem; }
+
+/* Floor plan frame — white background so the drawing breathes */
+.icf-stan-plan {
+    background: #fff;
+    border: 1px solid var(--icf-gray-200);
+    border-radius: var(--icf-radius-lg);
+    padding: 1rem;
+}
+.icf-stan-plan img { width: 100%; height: auto; display: block; }
+.icf-stan-plan + .icf-stan-plan { margin-top: 1rem; }
+
+/* Room list table (inside a <details>) */
+.icf-stan-rooms { width: 100%; font-size: 0.9rem; border-collapse: collapse; }
+.icf-stan-rooms td {
+    padding: 0.35rem 0.5rem;
+    border-bottom: 1px solid var(--icf-gray-200);
+    color: var(--icf-gray-700);
+}
+.icf-stan-rooms td:last-child { text-align: right; white-space: nowrap; }
+.icf-stan-rooms tr.icf-stan-total td {
+    font-weight: 700;
+    color: var(--icf-charcoal);
+}
+
 /* Slim CTA band — understated prompt + button at the foot of a page */
 .icf-cta-slim {
     background: var(--icf-primary-50);
