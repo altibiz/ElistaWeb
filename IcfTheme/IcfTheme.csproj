@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Razor">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
   </PropertyGroup>
 
@@ -15,7 +15,6 @@
         <PackageReference Include="OrchardCore.Html" Version="2.2.1" />
         <PackageReference Include="OrchardCore.Lists" Version="2.2.1" />
         <PackageReference Include="OrchardCore.ResourceManagement" Version="2.2.1" />
-        <PackageReference Include="Microsoft.AspNetCore.Mvc.Localization" Version="2.2.0" />
         <PackageReference Include="OrchardCore.Alias" Version="2.2.1" />
         <PackageReference Include="OrchardCore.ContentFields" Version="2.2.1" />
         <PackageReference Include="OrchardCore.Flows" Version="2.2.1" />
