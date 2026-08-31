@@ -1,0 +1,74 @@
+@using System.Globalization
+@inject OrchardCore.Localization.ILocalizationService LocalizationService
+@{
+    var culture = CultureInfo.CurrentUICulture.Name;
+    var isEn = culture.StartsWith("en", StringComparison.OrdinalIgnoreCase);
+    string L(string hr, string en) => isEn ? en : hr;
+
+    var supported = await LocalizationService.GetSupportedCulturesAsync();
+
+    var email = "hi@one2e.studio";
+    var instagram = "https://www.instagram.com/one2e.studio/";
+}
+<!DOCTYPE html>
+<html lang="@culture">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light only" />
+    <title>@RenderTitleSegments(Site.SiteName, "before")</title>
+    <meta name="description" content="@L("one2e studio — studio za interijere, eksterijere i arhitekturu. Nova web stranica uskoro.", "one2e studio — interior, exterior and architecture studio. New website coming soon.")" />
+    <link rel="icon" href="~/One2eTheme/img/one2e/one2e-logo.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="~/One2eTheme/img/one2e/one2e-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/One2eTheme/css/one2e.css" asp-append-version="true" />
+    <resources type="Meta" />
+    <resources type="HeadLink" />
+    <resources type="Stylesheet" />
+    <resources type="HeadScript" />
+    @await RenderSectionAsync("HeadMeta", required: false)
+</head>
+<body class="o2-body">
+    <header class="o2-topbar">
+        <a class="o2-mark" href="@(isEn ? "/en" : "/")">
+            <img class="o2-mark-logo" src="~/One2eTheme/img/one2e/one2e-logo.svg" alt="" />
+            <span class="o2-mark-text">one2e<span class="o2-mark-dot">.</span>studio</span>
+        </a>
+        @if (supported != null && supported.Length > 1)
+        {
+            <div class="o2-langs">
+                <span class="o2-lang o2-lang-current">@culture.Split('-')[0].ToUpperInvariant()</span>
+                @foreach (var c in supported)
+                {
+                    if (!string.Equals(c, culture, StringComparison.OrdinalIgnoreCase))
+                    {
+                        <a class="o2-lang"
+                           asp-route="RedirectToLocalizedContent"
+                           asp-route-area="OrchardCore.ContentLocalization"
+                           asp-route-targetCulture="@c"
+                           asp-route-contentItemUrl="@Context.Request.Path.Value"
+                           asp-route-queryStringValue="@Context.Request.QueryString.Value">@c.Split('-')[0].ToUpperInvariant()</a>
+                    }
+                }
+            </div>
+        }
+    </header>
+
+    <main class="o2-main">
+        @await RenderSectionAsync("Messages", required: false)
+        @await RenderBodyAsync()
+    </main>
+
+    <footer class="o2-footer">
+        <span>© @DateTime.UtcNow.Year one2e studio</span>
+        <span class="o2-footer-links">
+            <a href="mailto:@email">@email</a>
+            <a href="@instagram" target="_blank" rel="noopener">@("@one2e.studio")</a>
+        </span>
+    </footer>
+
+    <resources type="FootScript" />
+</body>
+</html>

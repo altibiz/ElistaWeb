@@ -1,0 +1,109 @@
+{
+  "name": "One2e.Pages",
+  "displayName": "one2e studio — coming-soon page (HR/EN)",
+  "description": "Seeds the bilingual coming-soon home pages.",
+  "author": "one2e studio",
+  "website": "https://one2e.studio",
+  "version": "1.0.0",
+  "issetuprecipe": false,
+  "categories": [
+    "default"
+  ],
+  "tags": [
+    "one2e",
+    "content"
+  ],
+  "steps": [
+    {
+      "name": "content",
+      "data": [
+        {
+          "ContentItemId": "o2homehr000000000000000000",
+          "ContentType": "Page",
+          "DisplayText": "Početna",
+          "Latest": true,
+          "Published": true,
+          "Author": "admin",
+          "Page": {},
+          "TitlePart": {
+            "Title": "Početna"
+          },
+          "AutoroutePart": {
+            "Path": "pocetna",
+            "SetHomepage": true,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "LocalizationPart": {
+            "Culture": "hr",
+            "LocalizationSet": "o2set-home"
+          },
+          "FlowPart": {
+            "Widgets": [
+              {
+                "ContentItemId": "o2whomehr00000000000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"o2-hero\"><div class=\"o2-hero-copy\"><span class=\"o2-eyebrow\">Uskoro</span><h1 class=\"o2-hero-logo\"><img src=\"/One2eTheme/img/one2e/one2e-logo.svg\" alt=\"one2e.studio\" width=\"208\" height=\"209\" /></h1><p class=\"o2-tagline\">Studio za interijere, eksterijere i arhitekturu.</p><hr class=\"o2-rule\" /><p class=\"o2-note\">Pripremamo novu stranicu s odabranim projektima. Do tada nas pratite na Instagramu ili nam se javite izravno &mdash; rado ćemo poslušati što planirate.</p><div class=\"o2-actions\"><a class=\"o2-link\" href=\"https://www.instagram.com/one2e.studio/\" target=\"_blank\" rel=\"noopener\">Instagram <span class=\"o2-arrow\">&#8599;</span></a><a class=\"o2-link\" href=\"mailto:hi@one2e.studio\">Pošaljite upit</a></div></div><div class=\"o2-visual\" role=\"img\" aria-label=\"one2e studio\"></div></section>"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "ContentItemId": "o2homeen000000000000000000",
+          "ContentType": "Page",
+          "DisplayText": "Home",
+          "Latest": true,
+          "Published": true,
+          "Author": "admin",
+          "Page": {},
+          "TitlePart": {
+            "Title": "Home"
+          },
+          "AutoroutePart": {
+            "Path": "en",
+            "SetHomepage": false,
+            "Disabled": false,
+            "RouteContainedItems": false,
+            "Absolute": false
+          },
+          "LocalizationPart": {
+            "Culture": "en",
+            "LocalizationSet": "o2set-home"
+          },
+          "FlowPart": {
+            "Widgets": [
+              {
+                "ContentItemId": "o2whomeen00000000000000000",
+                "ContentType": "RawHtml",
+                "Latest": false,
+                "Published": false,
+                "Author": "admin",
+                "FlowMetadata": {
+                  "Alignment": 0,
+                  "Size": 100
+                },
+                "RawHtml": {
+                  "Content": {
+                    "Html": "<section class=\"o2-hero\"><div class=\"o2-hero-copy\"><span class=\"o2-eyebrow\">Coming soon</span><h1 class=\"o2-hero-logo\"><img src=\"/One2eTheme/img/one2e/one2e-logo.svg\" alt=\"one2e.studio\" width=\"208\" height=\"209\" /></h1><p class=\"o2-tagline\">An interior, exterior and architecture studio.</p><hr class=\"o2-rule\" /><p class=\"o2-note\">We are putting together a new site with selected projects. Until then, follow along on Instagram or get in touch directly &mdash; we would love to hear what you are planning.</p><div class=\"o2-actions\"><a class=\"o2-link\" href=\"https://www.instagram.com/one2e.studio/\" target=\"_blank\" rel=\"noopener\">Instagram <span class=\"o2-arrow\">&#8599;</span></a><a class=\"o2-link\" href=\"mailto:hi@one2e.studio\">Send an enquiry</a></div></div><div class=\"o2-visual\" role=\"img\" aria-label=\"one2e studio\"></div></section>"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "name": "one2e",
+  "displayName": "one2e studio — Setup",
+  "description": "Setup recipe for the one2e.studio tenant. Bilingual HR/EN, coming-soon page only.",
+  "author": "one2e studio",
+  "website": "https://one2e.studio",
+  "version": "1.0.0",
+  "issetuprecipe": true,
+  "categories": [ "default" ],
+  "tags": [ "one2e", "studio", "interior", "architecture" ],
+
+  "variables": {
+    "adminUrlPrefix": "[js: configuration('OrchardCore_Admin:AdminUrlPrefix', 'Admin')]"
+  },
+
+  "steps": [
+    {
+      "name": "feature",
+      "enable": [
+        "OrchardCore.Liquid",
+        "OrchardCore.Settings",
+        "OrchardCore.Contents",
+        "OrchardCore.ContentTypes",
+        "OrchardCore.ContentFields",
+        "OrchardCore.Widgets",
+        "OrchardCore.Flows",
+        "OrchardCore.Media",
+        "OrchardCore.Admin",
+        "OrchardCore.AdminMenu",
+        "OrchardCore.Alias",
+        "OrchardCore.Autoroute",
+        "OrchardCore.Resources",
+        "OrchardCore.Recipes",
+        "OrchardCore.Users",
+        "OrchardCore.Roles",
+        "OrchardCore.Localization",
+        "OrchardCore.ContentLocalization",
+        "OrchardCore.ContentLocalization.ContentCulturePicker",
+        "OrchardCore.ContentPreview",
+        "OrchardCore.Diagnostics",
+        "OrchardCore.HomeRoute",
+        "OrchardCore.Html",
+        "OrchardCore.Title",
+        "OrchardCore.Navigation",
+        "OrchardCore.Themes",
+        "One2eTheme",
+        "SafeMode",
+        "TheAdmin"
+      ]
+    },
+    {
+      "name": "themes",
+      "admin": "TheAdmin",
+      "site": "One2eTheme"
+    },
+    {
+      "name": "settings",
+      "LocalizationSettings": {
+        "DefaultCulture": "hr",
+        "SupportedCultures": [ "hr", "en" ]
+      }
+    },
+    {
+      "name": "ContentDefinition",
+      "ContentTypes": [
+        {
+          "Name": "RawHtml",
+          "DisplayName": "Raw Html",
+          "Settings": {
+            "ContentTypeSettings": { "Draftable": true, "Versionable": true, "Securable": true, "Stereotype": "Widget" }
+          },
+          "ContentTypePartDefinitionRecords": [
+            { "PartName": "RawHtml", "Name": "RawHtml", "Settings": { "ContentTypePartSettings": { "Position": "0" } } }
+          ]
+        },
+        {
+          "Name": "Page",
+          "DisplayName": "Page",
+          "Settings": {
+            "ContentTypeSettings": { "Creatable": true, "Draftable": true, "Versionable": true, "Listable": true, "Securable": true }
+          },
+          "ContentTypePartDefinitionRecords": [
+            { "PartName": "TitlePart", "Name": "TitlePart", "Settings": { "ContentTypePartSettings": { "Position": "0" } } },
+            {
+              "PartName": "AutoroutePart", "Name": "AutoroutePart",
+              "Settings": {
+                "ContentTypePartSettings": { "Position": "1" },
+                "AutoroutePartSettings": { "AllowCustomPath": true, "Pattern": "{{ Model.ContentItem | display_text | slugify }}", "ShowHomepageOption": true }
+              }
+            },
+            { "PartName": "FlowPart", "Name": "FlowPart", "Settings": { "ContentTypePartSettings": { "Position": "2" } } },
+            { "PartName": "LocalizationPart", "Name": "LocalizationPart", "Settings": { "ContentTypePartSettings": { "Position": "3" } } },
+            { "PartName": "Page", "Name": "Page", "Settings": { "ContentTypePartSettings": { "Position": "4" } } }
+          ]
+        }
+      ],
+      "ContentParts": [
+        { "Name": "FlowPart", "Settings": { "ContentPartSettings": { "Attachable": true, "Description": "Customizable body where you can build a content structure with widgets." } }, "ContentPartFieldDefinitionRecords": [] },
+        { "Name": "AutoroutePart", "Settings": { "ContentPartSettings": { "Attachable": true, "Description": "Provides a custom url for your content item." } }, "ContentPartFieldDefinitionRecords": [] },
+        { "Name": "TitlePart", "Settings": { "ContentPartSettings": { "Attachable": true, "Description": "Provides a Title for your content item.", "DefaultPosition": "0" } }, "ContentPartFieldDefinitionRecords": [] },
+        {
+          "Name": "RawHtml",
+          "Settings": {},
+          "ContentPartFieldDefinitionRecords": [
+            { "FieldName": "HtmlField", "Name": "Content", "Settings": { "ContentPartFieldSettings": { "DisplayName": "Content", "Position": "0", "Editor": "Multiline" } } }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Roles",
+      "Roles": [
+        { "Name": "Anonymous", "Description": "Anonymous role", "Permissions": [ "ViewContent" ] }
+      ]
+    },
+    {
+      "name": "AdminMenu",
+      "data": [
+        {
+          "Id": "one2e-admin-menu-root",
+          "Name": "Admin menus",
+          "Enabled": true,
+          "MenuItems": [
+            {
+              "$type": "OrchardCore.AdminMenu.AdminNodes.PlaceholderAdminNode, OrchardCore.AdminMenu",
+              "LinkText": "Sadržaj / Content",
+              "PermissionNames": [],
+              "UniqueId": "one2e-admin-content",
+              "Enabled": true,
+              "LinkToFirstChild": true,
+              "Items": [
+                {
+                  "$type": "OrchardCore.AdminMenu.AdminNodes.LinkAdminNode, OrchardCore.AdminMenu",
+                  "LinkText": "Pages",
+                  "LinkUrl": "[js: variables('adminUrlPrefix') + '/Contents/ContentItems?contentsStatus=Latest&orderBy=Modified&typeName=Page']",
+                  "UniqueId": "one2e-admin-pages",
+                  "Enabled": true,
+                  "Position": "0",
+                  "Items": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "recipes",
+      "Values": [
+        { "executionid": "One2eTheme", "name": "One2e.Pages" }
+      ]
+    }
+  ]
+}
