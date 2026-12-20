@@ -25,6 +25,9 @@
     <PackageReference Include="OrchardCore.ContentLocalization" Version="2.2.1" />
     <PackageReference Include="OrchardCore.ResourceManagement" Version="2.2.1" />
     <PackageReference Include="OrchardCore.Media" Version="2.2.1" />
+    <PackageReference Include="OrchardCore.Recipes.Abstractions" Version="2.2.1" />
+    <PackageReference Include="OrchardCore.Infrastructure.Abstractions" Version="2.2.1" />
+    <PackageReference Include="OrchardCore.Data.Abstractions" Version="2.2.1" />
   </ItemGroup>
 
 </Project>

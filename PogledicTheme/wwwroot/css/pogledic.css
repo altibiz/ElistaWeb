@@ -109,7 +109,7 @@ a.pg-lang:hover { color: var(--pg-teal-dark); }
 .pg-hero-card ul { margin: 0; padding-left: 1.1rem; color: #c4d6e8; }
 .pg-hero-card li { margin-bottom: .4rem; }
 
-/* Hero portrait placeholder (drop a real headshot into .pg-hero-portrait-img later) */
+/* Hero portrait */
 .pg-hero-portrait { max-width: 380px; margin: 0 0 0 auto; }
 .pg-hero-portrait-img {
   position: relative; aspect-ratio: 4 / 5; border-radius: 18px; overflow: hidden;
@@ -122,6 +122,11 @@ a.pg-lang:hover { color: var(--pg-teal-dark); }
   content: ""; position: absolute; inset: 0;
   background: radial-gradient(circle at 50% 38%, rgba(14, 154, 163, .35), transparent 60%);
 }
+.pg-hero-portrait-img:has(> img)::before { display: none; }
+.pg-hero-portrait-img > img,
+.pg-portrait > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pg-hero-portrait-img > img { object-position: 50% 20%; }
+.pg-portrait > img { object-position: 68% 50%; }
 .pg-hero-portrait-monogram {
   position: relative; z-index: 1; width: 104px; height: 104px; border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
@@ -156,7 +161,7 @@ a.pg-lang:hover { color: var(--pg-teal-dark); }
 
 /* ---------- About ---------- */
 .pg-about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: start; }
-.pg-portrait { background: var(--pg-bg-navy-tint); border-radius: var(--pg-radius); aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; color: var(--pg-muted); font-size: .9rem; border: 1px solid var(--pg-line); }
+.pg-portrait { position: relative; overflow: hidden; background: var(--pg-bg-navy-tint); border-radius: var(--pg-radius); aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; color: var(--pg-muted); font-size: .9rem; border: 1px solid var(--pg-line); }
 .pg-cred-list { list-style: none; margin: 1.2rem 0 0; padding: 0; }
 .pg-cred-list li { padding: .7rem 0 .7rem 1.7rem; border-bottom: 1px solid var(--pg-line); position: relative; color: #33495d; }
 .pg-cred-list li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: 8px; height: 8px; border-radius: 50%; background: var(--pg-teal); }
