@@ -12,7 +12,7 @@
 	  <PackageReference Include="OrchardCore.AutoSetup" Version="2.2.1" />
 	    <PackageReference Include="OrchardCore.Shells.Azure" Version="2.2.1" />
 	  <!-- Applies *.autosync.recipe.json of each tenant's enabled themes/modules on tenant start. -->
-	  <PackageReference Include="Altibiz.OrchardCore.AutosyncRecipes" Version="1.0.0" />
+	  <PackageReference Include="AltiBiz.OrchardCore.AutosyncRecipes" Version="2.0.0" />
 	  <!-- OrchardCore 2.2.1 pins these at 8.x; transitive deps ask for 9.x+, which NU1605-errors on net10.0. -->
 	  <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.11" />
 	  <PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="10.9.0" />
