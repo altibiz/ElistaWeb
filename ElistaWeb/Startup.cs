@@ -12,6 +12,8 @@ namespace ElistaWeb
         public void ConfigureServices(IServiceCollection services)
         {
             services.AddOrchardCms()
+                // Every tenant applies the *.autosync.recipe.json of its own enabled themes/modules.
+                .AddAutosyncRecipes()
 #if DEBUG
                 .AddSetupFeatures("OrchardCore.AutoSetup")
 #else
